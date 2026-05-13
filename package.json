@@ -1,0 +1,24 @@
+{
+  "name": "amazon-clone-project-html-css",
+  "version": "1.0.0",
+  "description": "",
+  "main": "cart.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AashishFad/Amazon-Frontend-Clone.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AashishFad/Amazon-Frontend-Clone/issues"
+  },
+  "homepage": "https://github.com/AashishFad/Amazon-Frontend-Clone#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
